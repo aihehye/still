@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><title>Still · Still frame</title><defs>
+<linearGradient id="a" x1=".15" y1="0" x2=".75" y2="1"><stop stop-color="#f1fcff"/><stop offset=".46" stop-color="#b7e5fa"/><stop offset="1" stop-color="#659fca"/></linearGradient>
+<linearGradient id="b" x1=".75" y1="0" x2=".25" y2="1"><stop stop-color="#a3dafa"/><stop offset="1" stop-color="#3c699b"/></linearGradient>
+<linearGradient id="c" x1=".5" y1="0" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9d8ef"/></linearGradient>
+<radialGradient id="d" cx=".28" cy=".2" r=".91"><stop stop-color="#f4fdff"/><stop offset=".55" stop-color="#a3d7f2"/><stop offset=".94" stop-color="#4c83af"/><stop offset="1" stop-color="#95ceef"/></radialGradient>
+</defs><path d="M12 36V17Q12 12 17 12H36M64 12H83Q88 12 88 17V36M88 64V83Q88 88 83 88H64M36 88H17Q12 88 12 83V64" fill="none" stroke="url(#a)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="50" cy="50" rx="14" ry="14" fill="url(#d)" /></svg>

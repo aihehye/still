@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><title>Still · Offset</title><defs>
+<linearGradient id="a" x1=".15" y1="0" x2=".75" y2="1"><stop stop-color="#f1fcff"/><stop offset=".46" stop-color="#b7e5fa"/><stop offset="1" stop-color="#659fca"/></linearGradient>
+<linearGradient id="b" x1=".75" y1="0" x2=".25" y2="1"><stop stop-color="#a3dafa"/><stop offset="1" stop-color="#3c699b"/></linearGradient>
+<linearGradient id="c" x1=".5" y1="0" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9d8ef"/></linearGradient>
+<radialGradient id="d" cx=".28" cy=".2" r=".91"><stop stop-color="#f4fdff"/><stop offset=".55" stop-color="#a3d7f2"/><stop offset=".94" stop-color="#4c83af"/><stop offset="1" stop-color="#95ceef"/></radialGradient>
+</defs><path d="M50 6C85 6 94 15 94 50S85 94 50 94 6 85 6 50 15 6 50 6ZM58 36Q36 36 36 58T58 80 80 58 58 36Z" fill="url(#a)" fill-rule="evenodd" /><path d="M7 52Q10 8 53 7C21 6 6 13 7 52Z" fill="url(#c)" fill-rule="evenodd" /></svg>

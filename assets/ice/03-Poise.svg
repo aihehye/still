@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><title>Still · Poise</title><defs>
+<linearGradient id="a" x1=".15" y1="0" x2=".75" y2="1"><stop stop-color="#f1fcff"/><stop offset=".46" stop-color="#b7e5fa"/><stop offset="1" stop-color="#659fca"/></linearGradient>
+<linearGradient id="b" x1=".75" y1="0" x2=".25" y2="1"><stop stop-color="#a3dafa"/><stop offset="1" stop-color="#3c699b"/></linearGradient>
+<linearGradient id="c" x1=".5" y1="0" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9d8ef"/></linearGradient>
+<radialGradient id="d" cx=".28" cy=".2" r=".91"><stop stop-color="#f4fdff"/><stop offset=".55" stop-color="#a3d7f2"/><stop offset=".94" stop-color="#4c83af"/><stop offset="1" stop-color="#95ceef"/></radialGradient>
+</defs><path d="M14 19H86A9 9 0 0 1 95 28V39Q95 45 89 45H67L50 32L33 45H11Q5 45 5 39V28Q5 19 14 19Z" fill="url(#a)" fill-rule="evenodd" /><path d="M46 49Q50 45 54 49L85 77Q91 83 82 83H18Q9 83 15 77Z" fill="url(#b)" fill-rule="evenodd" /><path d="M50 47L40 83H17Q10 83 15 77Z" fill="url(#a)" fill-rule="evenodd" /></svg>

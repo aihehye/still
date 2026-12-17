@@ -1,0 +1,10 @@
+build/
+*.apk
+*.idsig
+screen.png
+reference.mp4
+overview.jpg
+icons.png
+__pycache__/
+
+.env

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><title>Still · Hush</title><defs>
+<linearGradient id="a" x1=".15" y1="0" x2=".75" y2="1"><stop stop-color="#f1fcff"/><stop offset=".46" stop-color="#b7e5fa"/><stop offset="1" stop-color="#659fca"/></linearGradient>
+<linearGradient id="b" x1=".75" y1="0" x2=".25" y2="1"><stop stop-color="#a3dafa"/><stop offset="1" stop-color="#3c699b"/></linearGradient>
+<linearGradient id="c" x1=".5" y1="0" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9d8ef"/></linearGradient>
+<radialGradient id="d" cx=".28" cy=".2" r=".91"><stop stop-color="#f4fdff"/><stop offset=".55" stop-color="#a3d7f2"/><stop offset=".94" stop-color="#4c83af"/><stop offset="1" stop-color="#95ceef"/></radialGradient>
+</defs><path d="M50 8C21 8 20 31 17 50C15 63 6 67 6 74Q6 82 16 82H84Q94 82 94 74C94 67 85 63 83 50C80 31 79 8 50 8ZM50 49A12 12 0 1 0 50 73A12 12 0 1 0 50 49Z" fill="url(#d)" fill-rule="evenodd" /><path d="M39 87H61Q50 100 39 87Z" fill="url(#b)" fill-rule="evenodd" /></svg>

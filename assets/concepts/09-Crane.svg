@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><title>Still — Crane</title><defs>
+ <linearGradient id="a" x1=".12" y1=".08" x2=".85" y2=".95"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#8dc4e6"/><stop offset="1" stop-color="#8dc4e6" stop-opacity=".64"/></linearGradient>
+ <linearGradient id="b" x2=".65" y2="1"><stop stop-color="#8dc4e6"/><stop offset="1" stop-color="#8dc4e6" stop-opacity=".36"/></linearGradient>
+ </defs><path d="M5 12L65 47L44 76Z" fill="url(#a)" /><path d="M45 80L74 27L96 30L77 39L68 67Z" fill="url(#b)" /><path d="M38 78L17 57L6 61Z" fill="url(#a)" /><path d="M48 83L68 73L53 93Z" fill="url(#a)" /></svg>

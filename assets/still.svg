@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Still">
+  <defs>
+    <linearGradient id="slate" x2=".68" y2="1">
+      <stop stop-color="#7897a5"/><stop offset=".46" stop-color="#263e50"/><stop offset="1" stop-color="#0b1622"/>
+    </linearGradient>
+    <radialGradient id="mist" cx=".12" cy=".29" r=".75">
+      <stop stop-color="#c7e6ec" stop-opacity=".54"/><stop offset=".75" stop-color="#5e94a7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1=".15" y1="0" x2=".71" y2="1">
+      <stop stop-color="#ecfeff"/><stop offset=".42" stop-color="#7792a1"/><stop offset=".74" stop-color="#2e4151"/><stop offset="1" stop-color="#91afbd"/>
+    </linearGradient>
+    <linearGradient id="silver" x1=".2" x2=".68" y2="1">
+      <stop stop-color="#fff"/><stop offset=".34" stop-color="#e8f7fa"/><stop offset=".51" stop-color="#97b6c6"/><stop offset=".72" stop-color="#f4fcff"/><stop offset="1" stop-color="#b1ced9"/>
+    </linearGradient>
+    <path id="tile" d="M48 2C84 2 94 12 94 48S84 94 48 94 2 84 2 48 12 2 48 2Z"/>
+    <path id="s" d="M77 20H42C22 20 14 42 30 51L57 63H32L18 76H54C74 76 82 54 66 45L39 33H63Z"/>
+  </defs>
+  <use href="#tile" fill="url(#slate)"/>
+  <use href="#tile" fill="url(#mist)" stroke="url(#rim)" stroke-width="2.6"/>
+  <use href="#s" y="3" fill="#031729" opacity=".42"/>
+  <use href="#s" fill="url(#silver)"/>
+  <path d="M39 33H63L77 20C64 30 52 29 39 33ZM57 63H32L18 76C31 66 44 67 57 63Z" fill="#7196a7" opacity=".46"/>
+</svg>
